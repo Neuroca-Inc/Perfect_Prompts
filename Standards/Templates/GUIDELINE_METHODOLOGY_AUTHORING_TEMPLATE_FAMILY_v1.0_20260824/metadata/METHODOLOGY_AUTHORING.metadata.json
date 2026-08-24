@@ -1,0 +1,164 @@
+{
+  "template_id": "methodology-authoring",
+  "title": "Methodology Authoring Prompt Template",
+  "version": "1.0.0",
+  "status": "CANDIDATE",
+  "task_class": "reusable-method-authoring",
+  "purpose": "Produce a selectable methodology that turns an operating philosophy, observed success/failure pattern, or source-backed practice into a coherent repeatable method without claiming universal authority.",
+  "scope": "Authoring reusable methods with real process, decision logic, feedback, or staged progression.",
+  "use_when": [
+    "a reusable approach depends on a real process, decision procedure, feedback loop, or staged progression",
+    "an operating philosophy needs to become executable enough to guide repeated work",
+    "source material contains a method whose invariants and sequence should be reconstructed"
+  ],
+  "do_not_use_when": [
+    "unordered cross-cutting guidance is sufficient",
+    "the artifact is intended as a mandatory canonical Standard",
+    "the reusable unit is primarily scripts, schemas, tools, validators, or executable assets",
+    "the instruction exists only to perform one current task"
+  ],
+  "governing_standards": [
+    "Prompt Template Standard v1.1.0",
+    "AI / Agent Interaction and Operating Standard v1.0.0",
+    "Engineering and Software Architecture Standard v1.0.0 when the methodology concerns engineering",
+    "Research & Evidence Standard v1.0.1 when the methodology makes research/evidence claims"
+  ],
+  "required_authority_inputs": [
+    "user request",
+    "supplied source material when present"
+  ],
+  "compatible_methodologies": [],
+  "compatible_rulesets": [],
+  "persona_policy": "NONE",
+  "input_contract": {
+    "required_semantic_inputs": [
+      "methodology topic/problem pressure",
+      "target outcome or intended transformation"
+    ],
+    "required_operational_inputs": [],
+    "optional_context": [
+      "known successful behavior",
+      "known failure behavior",
+      "current Methodologies examples",
+      "hard invariants",
+      "terminology to preserve",
+      "intended users"
+    ],
+    "defaultable_inputs": [
+      "section ordering",
+      "whether a final one-sentence rule is useful"
+    ],
+    "derived_inputs": [
+      "dependency order of method steps",
+      "candidate failure surfaces grounded in the method structure"
+    ],
+    "missing_input_policy": "Inspect supplied sources first. Do not invent phases, invariants, or causal mechanisms. Ask or preserve a blocker when missing information changes the actual method."
+  },
+  "authority_contract": {
+    "controls": [
+      "authoring method and output structure for a candidate Methodology"
+    ],
+    "must_not_override": [
+      "user intent",
+      "project/domain canon",
+      "supplied authoritative source definitions",
+      "governing Standards"
+    ],
+    "reference_only": [
+      "neighboring Methodology examples unless separately designated as authority"
+    ]
+  },
+  "state_contract": {
+    "consumes": [
+      "supplied source material",
+      "observed success/failure evidence when provided"
+    ],
+    "produces": [
+      "Markdown Methodology artifact"
+    ],
+    "updates": [],
+    "durability": "reusable selectable method"
+  },
+  "execution_contract": {
+    "interaction_mode": "inspect-first; clarify only material semantic ambiguity",
+    "mutation_mode": "artifact-authoring only unless broader writes are explicitly requested",
+    "continuation_behavior": "preserve unresolved source conflicts and empirical status"
+  },
+  "tool_contract": {
+    "requires": [
+      "source reading when source material is supplied"
+    ],
+    "optional": [
+      "repository search",
+      "runtime/log inspection for failure-driven methodologies",
+      "reference comparison"
+    ],
+    "runtime_notes": "If the methodology is grounded in actual engineering failures, inspect the real failure chain when tools permit rather than authoring from a single traceback."
+  },
+  "output_contract": {
+    "artifacts": [
+      "finished Markdown Methodology"
+    ],
+    "reporting": "Keep process commentary minimal; surface material blockers, conflicts, or evidence limitations."
+  },
+  "validation_contract": {
+    "required_checks": [
+      "artifact-class check",
+      "selection/applicability check",
+      "dependency-order check",
+      "invariant-preservation check",
+      "failure-closure check when failure-driven",
+      "adaptation/feedback check",
+      "completion-condition check",
+      "source fidelity check",
+      "mechanism-claim check"
+    ],
+    "success_evidence": [
+      "completed validation pass",
+      "representative routing cases",
+      "failure-driven breadth-first stabilization worked classification"
+    ],
+    "successor_validator": null
+  },
+  "completion_contract": [
+    "finished Methodology exists",
+    "method contains a real earned operating structure",
+    "selection and escape conditions are visible",
+    "failure surfaces and success evidence are explicit where meaningful",
+    "artifact remains selectable rather than falsely universal"
+  ],
+  "failure_contract": {
+    "classification_failure": "route to Guideline/Standard/Skill/AGENTS as appropriate",
+    "unsupported_sequence": "remove arbitrary phases and reconstruct dependencies",
+    "source_conflict": "surface the conflict rather than synthesizing false consensus",
+    "missing_semantic_input": "inspect available state, then ask or preserve an explicit blocker rather than inventing the method"
+  },
+  "handoff_contract": {
+    "required": false,
+    "required_for_multisession": false,
+    "artifact": null
+  },
+  "representation_family": "guideline-methodology-authoring",
+  "supersedes": null,
+  "source_lineage": [
+    "Prompt Template Standard v1.1.0",
+    "Methodologies/Guided_Autonomy_Prompting/GAP_Domain_Agnostic.md",
+    "Methodologies/Guided_Autonomy_Prompting/GAP_Physics.md",
+    "Methodologies/Germinal_Theory/Emergence_Based_Design_AGENTS.md",
+    "Methodologies/Cognitive/Cross-Modal_Experiential_Indexing_System_Executive_Specification.md"
+  ],
+  "canonicalization_evidence": {
+    "representative_tasks": [
+      "four-part guided autonomy prompting method",
+      "failure-cluster breadth-first stabilization",
+      "phased cross-modal training methodology"
+    ],
+    "negative_controls": [
+      "cross-cutting truth guidance should route to Guideline",
+      "normative compliance rule should route to Standard",
+      "tool-and-validator package should route to Skill"
+    ],
+    "known_failures": [],
+    "review_notes": "Candidate only; empirical use is still required before canonical promotion."
+  }
+}

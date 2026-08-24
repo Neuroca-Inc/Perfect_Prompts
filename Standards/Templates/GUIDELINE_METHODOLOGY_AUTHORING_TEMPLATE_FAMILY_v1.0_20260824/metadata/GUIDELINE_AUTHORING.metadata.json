@@ -1,0 +1,151 @@
+{
+  "template_id": "guideline-authoring",
+  "title": "Guideline Authoring Prompt Template",
+  "version": "1.0.0",
+  "status": "CANDIDATE",
+  "task_class": "reusable-guidance-authoring",
+  "purpose": "Produce a durable cross-cutting Guideline from source material, observed practice, or an explicitly stated operating principle without inflating it into a Standard or Methodology.",
+  "scope": "Authoring reusable advisory guidance for prompting, reasoning, review, interaction, communication, or execution.",
+  "use_when": [
+    "reusable cross-cutting guidance should inform multiple task workflows",
+    "the source material contains principles or heuristics without a required complete operating sequence",
+    "an existing guidance corpus should be synthesized without becoming canonical compliance authority"
+  ],
+  "do_not_use_when": [
+    "the artifact requires a staged operating procedure or feedback loop",
+    "the artifact is intended as a canonical normative Standard",
+    "the reusable unit requires scripts, schemas, validators, tools, or executable packaging",
+    "the instruction is project-specific persistent AGENTS behavior"
+  ],
+  "governing_standards": [
+    "Prompt Template Standard v1.1.0",
+    "AI / Agent Interaction and Operating Standard v1.0.0",
+    "Documentation Standard v1.0.0"
+  ],
+  "required_authority_inputs": [
+    "user request",
+    "supplied source material when present"
+  ],
+  "compatible_methodologies": [],
+  "compatible_rulesets": [],
+  "persona_policy": "NONE",
+  "input_contract": {
+    "required_semantic_inputs": [
+      "guideline topic or intended behavior",
+      "observed problem/motivation or desired effect"
+    ],
+    "required_operational_inputs": [],
+    "optional_context": [
+      "existing Guidelines examples",
+      "source notes/files",
+      "intended consumers",
+      "known exclusions",
+      "terminology to preserve"
+    ],
+    "defaultable_inputs": [
+      "section ordering",
+      "amount of examples when not material"
+    ],
+    "derived_inputs": [
+      "candidate thematic grouping",
+      "likely anti-patterns supported by the source structure"
+    ],
+    "missing_input_policy": "Inspect supplied sources first. Infer only non-semantic presentation details. If a missing fact would change artifact class, scope, or meaning, preserve the ambiguity or ask a focused question."
+  },
+  "authority_contract": {
+    "controls": [
+      "authoring method and output structure for a candidate Guideline"
+    ],
+    "must_not_override": [
+      "user intent",
+      "project/domain canon",
+      "supplied authoritative source definitions",
+      "governing Standards"
+    ],
+    "reference_only": [
+      "neighboring Guideline examples unless separately designated as authority"
+    ]
+  },
+  "state_contract": {
+    "consumes": [
+      "supplied source material"
+    ],
+    "produces": [
+      "Markdown Guideline artifact"
+    ],
+    "updates": [],
+    "durability": "reusable artifact"
+  },
+  "execution_contract": {
+    "interaction_mode": "inspect-first; clarify only material semantic ambiguity",
+    "mutation_mode": "artifact-authoring only unless broader writes are explicitly requested",
+    "continuation_behavior": "preserve source conflicts and unresolved classification issues"
+  },
+  "tool_contract": {
+    "requires": [
+      "source reading when source material is supplied"
+    ],
+    "optional": [
+      "repository search",
+      "reference comparison"
+    ],
+    "runtime_notes": "Provider-specific file/tool names remain runtime bindings."
+  },
+  "output_contract": {
+    "artifacts": [
+      "finished Markdown Guideline"
+    ],
+    "reporting": "Keep process commentary minimal; surface only material source conflicts or unresolved semantic blockers."
+  },
+  "validation_contract": {
+    "required_checks": [
+      "artifact-class check",
+      "scope/applicability check",
+      "whole-idea fidelity check",
+      "internal consistency check",
+      "source fidelity check",
+      "anti-pattern/misuse check"
+    ],
+    "success_evidence": [
+      "completed validation pass",
+      "representative classification cases"
+    ],
+    "successor_validator": null
+  },
+  "completion_contract": [
+    "finished Guideline exists",
+    "artifact remains guidance rather than drifting into Methodology/Standard/Skill/AGENTS",
+    "scope and important misuse cases are visible",
+    "source-derived content is preserved at its actual strength"
+  ],
+  "failure_contract": {
+    "classification_failure": "route to the correct artifact class instead of forcing a Guideline",
+    "source_conflict": "surface the conflict and preserve controlling distinctions",
+    "missing_semantic_input": "inspect available state, then ask or preserve an explicit blocker rather than inventing material content"
+  },
+  "handoff_contract": {
+    "required": false,
+    "required_for_multisession": false,
+    "artifact": null
+  },
+  "representation_family": "guideline-methodology-authoring",
+  "supersedes": null,
+  "source_lineage": [
+    "Prompt Template Standard v1.1.0",
+    "Guidelines/README.md",
+    "Guidelines/Rigorous-Truth-Seeking.md",
+    "AI / Agent Interaction and Operating Standard v1.0.0"
+  ],
+  "canonicalization_evidence": {
+    "representative_tasks": [
+      "cross-cutting truth discipline",
+      "communication guidance"
+    ],
+    "negative_controls": [
+      "failure-cluster stabilization should route to Methodology",
+      "normative file-size mandate should route to Standard"
+    ],
+    "known_failures": [],
+    "review_notes": "Candidate only; empirical use is still required before canonical promotion."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "package_id": "guideline-methodology-authoring-template-family-v1.0.0-20260824",
+  "title": "Guideline / Methodology Authoring Template Family v1.0.0",
+  "status": "CANDIDATE",
+  "created_at": "2026-08-24T06:44:00-05:00",
+  "source_corpus": [
+    "Agentic.zip",
+    "Guidelines.zip",
+    "Methodologies(1).zip"
+  ],
+  "template_family": [
+    "guideline-methodology-router",
+    "guideline-authoring",
+    "methodology-authoring"
+  ],
+  "audit_scope": {
+    "agentic_reference": "Prompt Template Standard v1.1 plus supporting AI-agent, documentation, engineering, and research standards",
+    "guideline_examples": "Guidelines README plus Rigorous Truth-Seeking",
+    "methodology_examples": "Guided Autonomy Prompting domain-agnostic/physics, Emergence Based Design, Cross-Modal Experiential Indexing System",
+    "method": "archive inventory, direct source inspection, artifact-class synthesis, metadata-schema validation, representative routing controls"
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 695,
+      "sha256": "58f98a50b5a805ba4d7392c3d5a1ca3b10dd58dc97777d1bdf62559d37d0f81c"
+    },
+    {
+      "path": "CONFORMANCE_REPORT.md",
+      "bytes": 2664,
+      "sha256": "d878c49312de02ddb9b247552c4cb9f178e907bec4458e13994f0e073c9e87fe"
+    },
+    {
+      "path": "GUIDELINE_AUTHORING_PROMPT_TEMPLATE_v1.0_20260824.md",
+      "bytes": 7910,
+      "sha256": "42dab1f8d1c08514d2922a5622d759de3703519f69151366ad5ae81f200d24c3"
+    },
+    {
+      "path": "GUIDELINE_OR_METHODOLOGY_ROUTER_v1.0_20260824.md",
+      "bytes": 4470,
+      "sha256": "da5a6558a6e8dbf44a04a7254e863c050daa8fb0455c197fbe1cece8c7d0d41b"
+    },
+    {
+      "path": "METHODOLOGY_AUTHORING_PROMPT_TEMPLATE_v1.0_20260824.md",
+      "bytes": 10749,
+      "sha256": "8520cb6bcbf86081f291a425c3cdee420a04ce7f82904e8dc6d8a8b1594c7844"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2065,
+      "sha256": "ba5ffff2a00155ca8bc9ad2e453d859e26a32bcb9834276cb5464b0dac3bd3b5"
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "bytes": 5750,
+      "sha256": "88e54e66f4f1097ec6ce517e532bcaf9b8b8e55a7ec838aea2ccebffd95bad58"
+    },
+    {
+      "path": "examples/BREADTH_FIRST_STABILIZATION_CASE.md",
+      "bytes": 1815,
+      "sha256": "31e4d2df5cde5a4c59d7ac00a83d51323f8388553036b010cc1c5888b3043cde"
+    },
+    {
+      "path": "examples/CLASSIFICATION_CASES.md",
+      "bytes": 2452,
+      "sha256": "97a0cbe78627a95aa3ac57efc44f652e85fec6961759b5f46e0a28b8515092f4"
+    },
+    {
+      "path": "metadata/GUIDELINE_AUTHORING.metadata.json",
+      "bytes": 5620,
+      "sha256": "6b3cc60d8fd7fa30f9a89ddffa8ed6bf5ac134c81d4fa2cb48f127b7ef30536a"
+    },
+    {
+      "path": "metadata/METHODOLOGY_AUTHORING.metadata.json",
+      "bytes": 6608,
+      "sha256": "329a185e62f154afe12dfdc0d266a0fc0a9725e9590a9909849c1cd3d371613f"
+    },
+    {
+      "path": "metadata/ROUTER.metadata.json",
+      "bytes": 3253,
+      "sha256": "298e714ea64dba8ca8151251f8f9d13cb6de80d2861af09932250c84f3ddcd76"
+    }
+  ]
+}

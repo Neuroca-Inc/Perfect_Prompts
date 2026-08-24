@@ -1,0 +1,94 @@
+{
+  "template_id": "guideline-methodology-router",
+  "title": "Guideline / Methodology Router",
+  "version": "1.0.0",
+  "status": "CANDIDATE",
+  "task_class": "artifact-routing",
+  "purpose": "Select the narrowest correct reusable artifact class before Guideline or Methodology authoring.",
+  "scope": "Routing reusable instruction artifacts among Guideline, Methodology, Standard, Skill, AGENTS, or one-off prompt classes.",
+  "use_when": [
+    "the desired reusable artifact is described as a guideline or methodology but the semantic class is uncertain",
+    "source material mixes philosophy, rules, process, and examples",
+    "misclassification would materially alter authority or structure"
+  ],
+  "do_not_use_when": [
+    "the correct artifact class is already explicitly fixed",
+    "the task is to perform the underlying work rather than author a reusable instruction artifact"
+  ],
+  "governing_standards": [
+    "Prompt Template Standard v1.1.0"
+  ],
+  "required_authority_inputs": [
+    "user request",
+    "supplied source material when present"
+  ],
+  "persona_policy": "NONE",
+  "input_contract": {
+    "required_semantic_inputs": [
+      "reusable idea/topic",
+      "desired effect or artifact intent"
+    ],
+    "required_operational_inputs": [],
+    "optional_context": [
+      "candidate class",
+      "source material",
+      "intended consumers",
+      "expected authority"
+    ],
+    "defaultable_inputs": [],
+    "derived_inputs": [
+      "artifact classification"
+    ],
+    "missing_input_policy": "Inspect supplied sources. Classify from semantic job when possible; ask only if unresolved ambiguity would change the artifact materially."
+  },
+  "authority_contract": {
+    "controls": [
+      "artifact-class selection"
+    ],
+    "must_not_override": [
+      "explicit user-selected class when it is semantically coherent",
+      "governing standards",
+      "project/domain canon"
+    ],
+    "reference_only": [
+      "current folder examples"
+    ]
+  },
+  "output_contract": {
+    "artifacts": [
+      "selected artifact class",
+      "brief classification rationale",
+      "next authoring target",
+      "source distinctions to preserve"
+    ]
+  },
+  "completion_contract": [
+    "one artifact class is selected or a precise unresolved ambiguity is surfaced",
+    "the next specialized authoring template is identified"
+  ],
+  "failure_contract": {
+    "ambiguous_class": "preserve the ambiguity or ask a focused question rather than silently choosing",
+    "alternate_class": "route to Standard, Skill, AGENTS, or one-off prompt when those semantics fit better"
+  },
+  "representation_family": "guideline-methodology-authoring",
+  "supersedes": null,
+  "source_lineage": [
+    "Prompt Template Standard v1.1.0",
+    "Guidelines/README.md",
+    "Methodologies/README.md"
+  ],
+  "canonicalization_evidence": {
+    "representative_tasks": [
+      "cross-cutting guidance",
+      "ordered methodology",
+      "normative standard",
+      "persistent AGENTS instruction",
+      "skill package"
+    ],
+    "negative_controls": [
+      "do not classify every reusable instruction as a Methodology"
+    ],
+    "known_failures": [],
+    "review_notes": "Candidate router; classification cases are included in the package."
+  }
+}
